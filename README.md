@@ -2,9 +2,10 @@
 
 <p align="center">Molecule-level decontamination for imaging-based spatial transcriptomics.</p>
 
-<p align="center"><a href="https://viewer.celldot.online">Live demo</a> · <a href="#install">Install</a> · <a href="#run-celldot-in-three-steps">Run</a> · <a href="#outputs">Outputs</a> · <a href="#the-viewer">Viewer</a></p>
+<p align="center"><a href="https://www.biorxiv.org/content/10.64898/2026.09.09.750350v1">Paper</a> · <a href="https://viewer.celldot.online">Live demo</a> · <a href="#install">Install</a> · <a href="#run-celldot-in-three-steps">Run</a> · <a href="#outputs">Outputs</a> · <a href="#the-viewer">Viewer</a></p>
 
 <p align="center">
+<a href="https://www.biorxiv.org/content/10.64898/2026.09.09.750350v1"><img src="https://img.shields.io/badge/bioRxiv-10.64898%2F2026.09.09.750350-BC2635.svg" alt="bioRxiv"></a>
 <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-green.svg" alt="License: MIT"></a>
 <a href="https://doi.org/10.5281/zenodo.22489061"><img src="https://img.shields.io/badge/DOI-10.5281%2Fzenodo.22489061-blue.svg" alt="DOI"></a>
 <a href="https://viewer.celldot.online"><img src="https://img.shields.io/badge/viewer-celldot.online-8E6BBF.svg" alt="Interactive viewer"></a>
@@ -124,5 +125,20 @@ every molecule and the references). Unpack `repro_data` next to `repro` and run 
 
 ## Citation
 
-Chen Y., Liu Y., et al. *Accurate and scalable decontamination of imaging-based spatial transcriptomics via optimal
-transport.* (manuscript in preparation)
+If you use CellDot, please cite the preprint:
+
+Chen, Y., Liu, Y., Chao, Z., Han, S., Zeng, Y., Yu, B., Zhang, F., Wu, A. R., Wang, J., Chen, H., Xiao, J. & Yang, C.
+Accurate and scalable decontamination of imaging-based spatial transcriptomics via optimal transport. *bioRxiv* (2026).
+https://doi.org/10.64898/2026.09.09.750350
+
+```bibtex
+@article{chen2026celldot,
+  title   = {Accurate and scalable decontamination of imaging-based spatial transcriptomics via optimal transport},
+  author  = {Chen, Yuheng and Liu, Yuyao and Chao, Zitong and Han, Shi and Zeng, Yeqin and Yu, Baichen and Zhang, Fan and
+             Wu, Angela Ruohao and Wang, Jiguang and Chen, Hao and Xiao, Jiashun and Yang, Can},
+  journal = {bioRxiv},
+  year    = {2026},
+  doi     = {10.64898/2026.09.09.750350},
+  url     = {https://www.biorxiv.org/content/10.64898/2026.09.09.750350v1}
+}
+```
